@@ -46,8 +46,8 @@
   --display-stretch: 96%;
   --ly-scale: 1.04;
 }
-.device { width: var(--dev-w, 220px); padding: 8px; background: var(--p-ink); border-radius: 36px; }
-.device img { display: block; width: 100%; height: auto; border-radius: 28px; }
+.device { width: var(--dev-w, 220px); padding: 8px; background: var(--p-ink); border-radius: 36px; overflow: hidden; align-self: flex-start; flex: 0 0 auto; }
+.device img { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 28px; }
 .device--hero { --dev-w: 302px; }
 .hero-visual { display: flex; justify-content: flex-end; }
 .phones { display: flex; justify-content: space-between; align-items: flex-start; margin-top: var(--s-7); }
@@ -55,6 +55,9 @@
 #recruteurs .wrap > .grid > .span-6 { display: flex; justify-content: flex-start; }
 #fonctionnement .dg { height: 400px; }
 #telecharger .card { min-height: 300px; }
+#telecharger .download-qr { display: grid; justify-items: center; gap: 6px; width: 132px; margin: 18px auto 0; padding: 8px; background: #fff; border-radius: var(--r-md); }
+#telecharger .download-qr img { display: block; width: 100%; height: auto; }
+#telecharger .download-qr figcaption { font-size: var(--t-small); line-height: 1.35; text-align: center; color: var(--p-muted); }
 #telecharger .ic-40 { width: 56px; height: 56px; }
 .nav__logo img { width: 28px; height: 28px; border-radius: 8px; }
 .close--word .closing__cta, .close--word { overflow: visible; }
@@ -76,6 +79,7 @@
   .phones .device { --dev-w: 210px; }
   #fonctionnement .dg { height: 500px; }
   #telecharger .card { display: grid; grid-template-columns: 72px 1fr; column-gap: 16px; align-items: center; min-height: 0; }
+  #telecharger .download-qr { grid-column: 1 / -1; width: 112px; margin-top: 12px; }
   #telecharger .ic-stage { height: 72px; margin: 0; grid-row: span 2; }
   #telecharger .ic-stage img { width: 44px; height: 44px; }
   #telecharger .card h3, #telecharger .card p { margin: 0; }
@@ -94,6 +98,7 @@
       <div class="nav__item"><a class="nav__link" href="#candidats">Candidats</a></div>
       <div class="nav__item"><a class="nav__link" href="#recruteurs">Recruteurs</a></div>
       <div class="nav__item"><a class="nav__link" href="#fonctionnement">Fonctionnement</a></div>
+      <div class="nav__item"><a class="nav__link" href="#mise-a-jour">Nouveautés</a></div>
     </nav>
     <div class="nav__actions">
       <a class="nav__link" href="https://dashboard.catchee.space">Espace recruteur</a>
@@ -198,6 +203,18 @@
     </div>
   </section>
 
+  <section class="section" id="mise-a-jour" aria-labelledby="mise-a-jour-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="t-label">Nouvelle mise à jour</p>
+          <h2 id="mise-a-jour-h">Les bonnes nouvelles arrivent au bon endroit</h2>
+        </div>
+        <p class="t-lead">Les notifications push vous préviennent des matchs et des messages, avec un récapitulatif quotidien en option. Touchez une notification pour ouvrir directement l’écran concerné. Les notifications sont aussi disponibles sur Android.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="section" id="telecharger" aria-labelledby="telecharger-h">
     <div class="wrap">
       <div class="section-head">
@@ -207,13 +224,21 @@
       <div class="grid">
         <article class="card span-3">
           <div class="frame ic-stage"><img src="assets/icons/app-store.svg" alt="" width="88" height="88"></div>
-          <h3><a class="link" href="https://apps.apple.com/fr/app/id6756895690">Télécharger sur l'App Store</a></h3>
+          <h3><a class="link" href="https://apps.apple.com/fr/app/catchee/id6756895690">Télécharger sur l'App Store</a></h3>
           <p>Pour iPhone.</p>
+          <figure class="download-qr">
+            <img src="assets/img/qr-app-store.svg" width="128" height="128" loading="lazy" alt="QR code pour télécharger Catchee sur l’App Store">
+            <figcaption>Scannez pour télécharger</figcaption>
+          </figure>
         </article>
         <article class="card span-3">
           <div class="frame ic-stage"><img src="assets/icons/google-play.svg" alt="" width="88" height="88"></div>
-          <h3><a class="link" href="https://play.google.com/store/apps/details?id=com.catchee.app">Télécharger sur Google Play</a></h3>
+          <h3><a class="link" href="https://play.google.com/store/apps/details?id=com.catchee.app&amp;hl=fr">Télécharger sur Google Play</a></h3>
           <p>Pour Android.</p>
+          <figure class="download-qr">
+            <img src="assets/img/qr-google-play.svg" width="128" height="128" loading="lazy" alt="QR code pour télécharger Catchee sur Google Play">
+            <figcaption>Scannez pour télécharger</figcaption>
+          </figure>
         </article>
         <article class="card span-3">
           <div class="frame ic-stage"><img src="assets/icons/ui-globe.svg" alt="" width="88" height="88"></div>
