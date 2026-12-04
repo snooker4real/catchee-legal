@@ -18,7 +18,7 @@ The page is built on the taste-skill system in `assets/`. Reuse it instead of wr
 - Fonts are self-hosted in `assets/fonts/` (Instrument Sans, DM Mono). Load nothing from Google or other CDNs.
 - Icons in `assets/icons/`: `ui-*.svg` are Lucide (ISC), the store badges come from gilbarbara/logos (CC0).
 - `system.js` lazy-imports `assets/effects/fx.js` (untracked) when an element has `data-fx` or `data-glow`: commit `assets/effects/` before using them.
-- Most of the taste-skill kit in `assets/` (demos, labs, unused moments and components, `index.json` and credits files) is local and untracked. Commit only the files the pages actually load.
+- Most of the taste-skill kit in `assets/` (demos, labs, unused moments and components, `index.json`) is local and untracked. Commit only the files the pages actually load, plus `assets/icons/icons-credits.json`: add an entry there for every new icon (Lucide's ISC license requires the notice).
 - Tone: professional, no emojis.
 
 ## Checking changes
