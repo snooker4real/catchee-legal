@@ -4,24 +4,25 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Politique de confidentialité — Catchee</title>
-<style>body{font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;color:#1b2430}h1{font-size:28px}h2{margin-top:32px;font-size:20px}a{color:#0a6cff}li{margin:4px 0}small{color:#667}</style>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:760px;margin:0 auto;padding:24px;color:#1b2430}h1{font-size:28px}h2{margin-top:32px;font-size:20px}a{color:#0a6cff}li{margin:4px 0}small{color:#667}.legal-footer{margin-top:48px;padding-top:16px;border-top:1px solid #d9dde6;font-size:14px;color:#667}</style>
 </head>
 <body>
 <p><a href="/">&larr; Retour à l'accueil</a></p>
 <h1>Politique de confidentialité de Catchee</h1>
-<p><small>Dernière mise à jour : 30 novembre 2026</small></p>
+<p><small>Dernière mise à jour : 7 décembre 2026</small></p>
 <p>Catchee (« nous ») est une application de mise en relation entre candidats et recruteurs. Cette page explique quelles données nous traitons, pourquoi, et comment exercer tes droits.</p>
 
 <h2>1. Qui est responsable ?</h2>
-<p>Le responsable du traitement est l'éditeur de Catchee (Catchee Group). Contact : <a href="mailto:appcatchee@gmail.com">appcatchee@gmail.com</a>.</p>
+<p>Le responsable du traitement est l'éditeur de Catchee (Catchee Group, [à compléter : raison sociale, adresse]). Contact : <a href="mailto:appcatchee@gmail.com">appcatchee@gmail.com</a>.</p>
 
 <h2>2. Données que nous collectons</h2>
 <ul>
-<li><b>Compte :</b> adresse e-mail, mot de passe (stocké chiffré), identifiant de connexion Google ou Apple si tu l'utilises, rôle (candidat ou recruteur), numéro de téléphone si tu le renseignes.</li>
-<li><b>Profil candidat :</b> prénom, nom, titre, compétences, expériences, formation, localisation, photo, CV et documents que tu téléverses.</li>
+<li><b>Compte :</b> adresse e-mail, mot de passe, géré et haché par Clerk, identifiant de connexion Google ou Apple si tu l'utilises, rôle (candidat ou recruteur), numéro de téléphone si tu le renseignes.</li>
+<li><b>Profil candidat :</b> prénom, nom, titre, compétences, expériences, formation, localisation, photo, CV et documents que tu téléverses. Lors de l'import d'un CV, nous lisons l'adresse e-mail et le numéro de téléphone qui y figurent pour remplir ton profil.</li>
 <li><b>Profil recruteur :</b> prénom, nom, entreprise, secteur, taille, site web, offres d'emploi publiées.</li>
 <li><b>Activité :</b> swipes (likes), matchs, messages échangés, notifications.</li>
 <li><b>Abonnement :</b> statut et plan d'abonnement. Les paiements sont traités par Stripe : nous ne voyons ni ne stockons ton numéro de carte.</li>
+<li><b>Retours :</b> titre, description, capture d'écran éventuelle, modèle d'appareil et version de l'app, lorsque tu nous les envoies depuis l'app ou le site.</li>
 <li><b>Données techniques :</b> adresse IP, type d'appareil et journaux de sécurité nécessaires au fonctionnement et à la protection du service.</li>
 </ul>
 
@@ -31,30 +32,48 @@
 <li>Te proposer des offres ou des profils pertinents (score de compatibilité) et créer des matchs.</li>
 <li>Permettre la messagerie entre personnes qui ont matché.</li>
 <li>Gérer les abonnements et les paiements.</li>
-<li>Assurer la sécurité, prévenir les abus et améliorer le service.</li>
+<li>Assurer la sécurité, prévenir les abus et améliorer le service, notamment à partir des retours que tu nous envoies.</li>
+<li>Retrouver l'accès à ton compte quand ton e-mail figure dans un CV que tu as importé.</li>
 </ul>
 <p>Bases légales : exécution du contrat (fournir l'application), intérêt légitime (sécurité, amélioration) et ton consentement lorsque la loi l'exige.</p>
 
 <h2>4. Qui peut voir tes données</h2>
 <ul>
 <li>Les autres utilisateurs voient les informations de ton profil que tu rends visibles, selon ton rôle. Les messages ne sont visibles que par les personnes de la conversation.</li>
-<li><b>Prestataires techniques</b> qui traitent des données pour nous : Clerk (authentification), Stripe (paiement), Cloudflare (stockage de fichiers et réseau) et un service d'envoi d'e-mails.</li>
+<li><b>Prestataires techniques</b> qui traitent des données pour nous :
+<ul>
+<li>Clerk : authentification (États-Unis) ;</li>
+<li>Stripe : paiement des abonnements (États-Unis) ;</li>
+<li>Cloudflare : stockage de fichiers, hébergement et réseau (États-Unis) ;</li>
+<li>Expo (Expo, 650 Industries) : notifications push, avec le jeton de ton appareil et le contenu des notifications (États-Unis) ;</li>
+<li>API Ninjas : conversion de la ville renseignée en coordonnées (géocodage) ;</li>
+<li>Resend : envoi des e-mails liés au service (États-Unis).</li>
+</ul>
+</li>
 <li>Nous ne vendons pas tes données.</li>
 </ul>
+<p>Plusieurs de ces prestataires sont établis aux États-Unis. Ces transferts hors de l'Union européenne sont encadrés par les clauses contractuelles types de la Commission européenne. L'application et son API tournent sur un serveur dédié que nous administrons.</p>
 
 <h2>5. Durée de conservation</h2>
-<p>Nous conservons tes données tant que ton compte est actif. Si tu supprimes ton compte, ton profil, tes fichiers et tes messages sont supprimés, sauf obligation légale de conservation (par exemple facturation).</p>
+<p>Nous conservons tes données tant que ton compte est actif. Si tu supprimes ton compte, ton profil, tes fichiers et tes conversations sont supprimés, pour les deux personnes (messages et fichiers des deux côtés), sauf obligation légale de conservation.</p>
 
 <h2>6. Tes droits</h2>
-<p>Tu peux accéder à tes données, les corriger, les exporter, t'opposer à un traitement ou demander leur suppression. Tu peux supprimer ton compte directement dans l'application (Réglages) ou nous écrire à <a href="mailto:appcatchee@gmail.com">appcatchee@gmail.com</a>. Tu peux aussi introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+<p>Tu peux accéder à tes données, les corriger, demander une copie de tes données, t'opposer à un traitement ou demander leur suppression. Pour cela, écris à <a href="mailto:appcatchee@gmail.com">appcatchee@gmail.com</a> en indiquant l'adresse e-mail de ton compte. Tu peux aussi introduire une réclamation auprès de la CNIL (<a href="https://www.cnil.fr">cnil.fr</a>).</p>
+
+<h3 id="suppression">Supprimer ton compte</h3>
+<p>Dans l'application, ouvre l'onglet Profil, fais défiler jusqu'en bas, touche « Supprimer mon compte » puis confirme. Tu peux aussi demander la suppression par e-mail à <a href="mailto:appcatchee@gmail.com">appcatchee@gmail.com</a>, depuis l'adresse de ton compte.</p>
+<p>La suppression est définitive. Elle efface ton profil, tes CV, photos et documents, tes swipes, tes matchs, tes conversations pour les deux personnes (messages et fichiers des deux côtés), tes notifications, ton identifiant de connexion chez notre prestataire d'authentification (Clerk) et, pour un recruteur, les offres publiées. Ton abonnement est résilié. Les justificatifs de paiement restent chez Stripe, qui les conserve selon ses propres obligations.</p>
+<p>Une suppression faite dans l'application est traitée immédiatement. Une demande envoyée par e-mail reçoit une réponse dans un délai d'un mois au plus.</p>
 
 <h2>7. Sécurité</h2>
 <p>Les échanges avec l'application sont chiffrés (HTTPS), les mots de passe sont hachés et l'accès aux données est limité à ton propre compte.</p>
 
 <h2>8. Mineurs</h2>
-<p>Catchee s'adresse aux personnes de 16 ans et plus. Nous ne collectons pas sciemment de données d'enfants.</p>
+<p>Catchee s'adresse aux personnes de 16 ans et plus. En créant un compte, tu déclares avoir au moins 16 ans. Nous ne collectons pas sciemment de données d'enfants.</p>
 
 <h2>9. Modifications</h2>
 <p>Nous pouvons mettre à jour cette politique. La date de dernière mise à jour figure en haut de la page.</p>
+
+<footer class="legal-footer"><nav aria-label="Liens légaux"><a href="/">Accueil</a> · <a href="/privacy/" aria-current="page">Confidentialité</a> · <a href="/cgu/">Conditions d'utilisation</a> · <a href="/mentions-legales/">Mentions légales</a> · <a href="mailto:appcatchee@gmail.com">Contact</a></nav></footer>
 </body>
 </html>
